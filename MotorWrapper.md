@@ -1,4 +1,3 @@
-# MotorWrapper
 ## Usage
 ```java
 import com.WhatTime.frc.MotorWrapper;
