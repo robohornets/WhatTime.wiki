@@ -1,5 +1,3 @@
-# BrakelessReset
-
 ## Usage
 ```java
 import com.WhatTime.frc.BrakelessReset;
