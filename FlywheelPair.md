@@ -1,5 +1,3 @@
-# FlywheelPair
-
 ## Usage
 ```java
 import com.WhatTime.frc.FlywheelPair;
