@@ -37,4 +37,24 @@ public PositionManager(
 `currentAngleSupplier`: Gets an updating angle value from a sensor.
 
 ## Example Usage
-Coming soon
+```java
+new PositionManager(
+    0.0,
+    50.0,
+    List.of(
+        new MotorWrapper(leftMotor, true),
+        new  MotorWrapper(rightMotor, false)
+    ),
+    10.0,
+    0.5,
+    0.05,
+    2.0,
+    () -> subsystem.getDoubleForSupplier()
+)
+```
+This will create two new MotorWrapper objects and set the rest of the parameters to run the position manager. 
+
+**Note: Generally, MotorWrappers should not be created inside the List. This is only for demonstration purposes. Instead, they should be defined once and referenced throughout the code.**
+
+
+To create a supplier, we can use a lambda as seen in the last line. This automatically converts the method—which returns a double—into Supplier\<Double\>.
