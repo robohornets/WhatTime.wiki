@@ -6,4 +6,4 @@ First, [add the package to vendor libraries](https://docs.wpilib.org/en/stable/d
 ```
 https://raw.githubusercontent.com/CaedmonMyers/WhatTime/refs/heads/main/WhatTime.json
 ```
-
+Alternatively, you can download the Java class files and add those to your project (this is more work though).
