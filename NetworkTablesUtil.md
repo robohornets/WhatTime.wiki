@@ -1,4 +1,4 @@
-![Static Badge](https://img.shields.io/badge/Minimum_Version-v2026.1.5-brightgreen)
+![Static Badge](https://img.shields.io/badge/Minimum_Version-v2026.1.7-brightgreen)
 
 ## Usage
 ```java
