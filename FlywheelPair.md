@@ -1,6 +1,6 @@
 ## Usage
 ```java
-import com.WhatTime.frc.FlywheelPair;
+import com.btwrobotics.WhatTime.frc.FlywheelPair;
 ```
 The FlywheelPair class allows you to manage two motors together as a single unit, ideal for systems like dual-motor shooters, intakes, or feeders. It runs both motors at the same speed and handles directional inversion based on the configuration of the motors.
 
