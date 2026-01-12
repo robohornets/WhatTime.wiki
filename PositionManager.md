@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/Minimum_Version-v0.1.1-brightgreen)
+
 ## Usage
 ```java
 import com.WhatTime.frc.PositionManager;
