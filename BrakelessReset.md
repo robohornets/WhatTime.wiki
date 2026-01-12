@@ -1,6 +1,6 @@
 ## Usage
 ```java
-import com.1209robohornets.WhatTime.frc.BrakelessReset;
+import com.btwrobotics.WhatTime.frc.BrakelessReset;
 ```
 BrakelessReset is a WPILib Command that temporarily disables brake mode on a list of motors, allowing them to coast to a natural resting position. This is useful for recalibrating or zeroing encoders after the motors have moved freely.
 
