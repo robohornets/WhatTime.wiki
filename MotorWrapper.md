@@ -1,6 +1,6 @@
 ## Usage
 ```java
-import com.WhatTime.frc.MotorWrapper;
+import com.btwrobotics.WhatTime.frc.MotorWrapper;
 ```
 The MotorWrapper class wraps a TalonFX motor object and allows direction inversion logic to be built-in to simplify use across other classes.
 
