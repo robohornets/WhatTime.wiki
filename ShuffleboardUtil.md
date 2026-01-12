@@ -4,7 +4,7 @@
 
 ## Usage
 ```java
-import com.WhatTime.frc.DashboardManagers.ShuffleboardUtil;
+import com.btwrobotics.WhatTime.frc.DashboardManagers.ShuffleboardUtil;
 ```
 The ShuffleboardUtil class provides an easy way to display data on the Shuffleboard using the WPILib SmartDashboard system. It supports multiple data types with overloaded put() methods.
 
