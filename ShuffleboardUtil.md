@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/Minimum_Version-v0.1.1-brightgreen)
+
 #### Notice: [Shuffleboard](https://docs.wpilib.org/en/stable/docs/software/dashboards/shuffleboard/index.html) and [SmartDashboard](https://docs.wpilib.org/en/stable/docs/software/dashboards/smartdashboard/index.html#smartdashboard) have already been deprecated. They will be removed for the 2027 season. As a result, this part of the library will only be available through 2026. We recommend switching to NetworkTablesUtil for future support.
 
 ## Usage
