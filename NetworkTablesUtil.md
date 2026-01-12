@@ -1,3 +1,5 @@
+![Static Badge](https://img.shields.io/badge/Minimum_Version-v2026.1.5-brightgreen)
+
 ## Usage
 ```java
 import com.btwrobotics.WhatTime.frc.DashboardManagers.NetworkTablesUtil;
