@@ -2,7 +2,7 @@
 
 ## Usage
 ```java
-import com.WhatTime.frc.PositionManager;
+import com.btwrobotics.WhatTime.frc.PositionManager;
 ```
 PositionManager takes in an array of MotorWrapper objects. It will then automatically move the motors to the specified position. All motors will be moved to the same position, so it is important to use the ```inverted``` parameter if necessary.
 
